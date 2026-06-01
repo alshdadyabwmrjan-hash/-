@@ -1,0 +1,6 @@
+{
+  "name": "Meeting Agenda Builder",
+  "description": "Upload files or notes to automatically generate, optimize, and visualize structured meeting agendas with interactive timelines, stakeholder roles, and time management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
